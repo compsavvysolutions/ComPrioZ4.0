@@ -1,0 +1,3 @@
+PASS: 7 parser cases
+PASS: 12 credential checks
+PASS: 12 reminder timing checks
